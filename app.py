@@ -28,11 +28,6 @@ def get_articles_by_tag(tag):
     ]
 
 
-@app.route("/")
-def hello_world():
-    #name = "Pulkt"
-    return render_template('index.html')#, person=name)
-
 @app.route('/')
 def index():
     return render_template('index.html')
